@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "HelveticaNeueBlack";
+  src:
+    url("assets/fonts/HelveticaNeueBlack.woff2") format("woff2"),
+    url("assets/fonts/HelveticaNeueBlack.woff") format("woff");
+}
+@font-face {
+  font-family: "HelveticaNeueBold";
+  src:
+    url("assets/fonts/HelveticaNeueBold.woff2") format("woff2"),
+    url("assets/fonts/HelveticaNeueBold.woff") format("woff");
+}
+@font-face {
+  font-family: "HelveticaNeueLight";
+  src:
+    url("assets/fonts/HelveticaNeueLight.woff2") format("woff2"),
+    url("assets/fonts/HelveticaNeueLight.woff") format("woff");
+}
+@font-face {
+  font-family: "HelveticaNeueMedium";
+  src:
+    url("assets/fonts/HelveticaNeueMedium.woff2") format("woff2"),
+    url("assets/fonts/HelveticaNeueMedium.woff") format("woff");
+}
+@font-face {
+  font-family: "HelveticaNeueThin";
+  src:
+    url("assets/fonts/HelveticaNeueThin.woff2") format("woff2"),
+    url("assets/fonts/HelveticaNeueThin.woff") format("woff");
+}
+@font-face {
+  font-family: "HelveticaNeueUltraLight";
+  src:
+    url("assets/fonts/HelveticaNeueUltraLight.woff2") format("woff2"),
+    url("assets/fonts/HelveticaNeueUltraLight.woff") format("woff");
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  /* Fonts */
+  --font-helveticaNeuBold: "HelveticaNeueBold";
+  --font-helveticaNeuLight: "HelveticaNeueLight";
+  --font-helveticaNeuMedium: "HelveticaNeueMedium";
+  --font-helveticaNeuThin: "HelveticaNeueThin";
+  --font-helveticaNeueUltraLight: "HelveticaNeueUltraLight";
+
+  /* Colors */
+
+  --color-midnight-blue: #044572;
+  --color-sky-blue: #00b3ff;
+
+  --color-ice-blue: #e8f7ff;
+
+  --color-dark-bg: #0f172a;
+  --color-dark-text: #e2e8f0;
+
+  --color-white: #ffffff;
+  --color-light-text: #1e293b;
+
+  --color-charcoal: #252422;
+  --color-lightGray: #f5f5f5;
+  --color-gray: #4f4f4f;
+
+  --color-red: #db1b1b;
+  --color-orange: #fb8e2f;
+
+  /* Media Query */
+  --breakpoint-3xl: 1800px;
+}
+
+@utility font72 {
+  @apply text-[28px] lg:text-[36px] xl:text-[46px] 2xl:text-[58px] [@media(min-width:1800px)]:text-[72px];
+}
+
+@utility font60 {
+  @apply text-[20px] md:text-[24px] lg:text-[30px] xl:text-[38px] 2xl:text-[48px] [@media(min-width:1800px)]:text-[60px];
+}
+
+@utility font40 {
+  @apply text-[16px] lg:text-[20px] xl:text-[24px] 2xl:text-[32px] [@media(min-width:1800px)]:text-[40px];
+}
+
+@utility font32 {
+  @apply text-[16px] md:text-[20px] xl:text-[26px] 2xl:text-[26px] [@media(min-width:1800px)]:text-[32px];
+}
+
+@utility font28 {
+  @apply text-[14px] md:text-[18px] xl:text-[22px] 2xl:text-[26px] [@media(min-width:1800px)]:text-[28px];
+}
+
+@utility font24 {
+  @apply text-[16px] xl:text-[18px] 2xl:text-[20px] [@media(min-width:1800px)]:text-[24px];
+}
+
+@utility font20 {
+  @apply xl:text-[14px] 2xl:text-[16px] [@media(min-width:1800px)]:text-[20px];
+}
+
+@utility font18 {
+  @apply xl:text-[14px] 2xl:text-[16px] [@media(min-width:1800px)]:text-[18px];
+}
+
+@utility font16 {
+  @apply text-[14px] 2xl:text-[16px];
+}
+
+@utility font14 {
+  @apply text-[14px];
+}
+
+@utility wrapper {
+  @apply px-5 lg:px-10 xl:px-[60px] 2xl:px-20 [@media(min-width:1800px)]:px-[100px];
+}
+
+@layer component {
+  .ctaBase {
+    @apply sm:font20 font14 font-helveticaNeuBold inline-flex cursor-pointer items-center justify-center gap-2.5 rounded-xl border-none px-[38px] py-4 leading-[140%] capitalize transition-all duration-300 ease-out hover:shadow-[0px_6px_10px_4px_rgba(0,0,0,0.15)] sm:px-4 sm:py-2.5 2xl:px-30 2xl:py-14 [@media(min-width:1440px)]:rounded-md [@media(min-width:1440px)]:px-6 [@media(min-width:1440px)]:py-3;
+  }
+
+  .ctaBlue {
+    @apply bg-midnight-blue text-white;
+  }
+
+  .ctaWhite {
+    @apply text-midnight-blue bg-white;
+  }
+}
