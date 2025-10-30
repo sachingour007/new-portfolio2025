@@ -25,7 +25,9 @@ const ParticlesBackground = () => {
         className="my-particles-wrapper"
         options={{
           background: {
-            color: { value: isDark === "dark" ? "#000" : "#fff" },
+            color: {
+              value: isDark === "dark" ? "#000" : "#ffffff",
+            },
           },
           fpsLimit: 120,
           interactivity: {
@@ -55,10 +57,10 @@ const ParticlesBackground = () => {
               outModes: { default: "bounce" },
               speed: 3,
             },
-            number: { density: { enable: true, area: 800 }, value: 80 },
+            number: { density: { enable: true, area: 800 }, value: 100 },
             opacity: { value: 0.5 },
             shape: { type: "circle" },
-            size: { value: { min: 1, max: 5 } },
+            size: { value: { min: 2, max: 5 } },
           },
           detectRetina: true,
         }}

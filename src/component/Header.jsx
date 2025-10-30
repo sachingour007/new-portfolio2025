@@ -1,9 +1,7 @@
-import React from "react";
 import { cn } from "../lib/utils";
 import { navLinks } from "../constant/data";
 import { Link, useNavigate } from "react-router-dom";
-import newLogo from "../assets/images/sg-new-logo.png";
-import darkMode from "../assets/images/dark-mode-icon.svg";
+import newLogo from "../assets/images/sachin-gour-logo-1.png";
 import { useTheme } from "../context/ThemeContext";
 
 const Header = () => {
@@ -20,7 +18,7 @@ const Header = () => {
     <header id="mainHeader" className="fixed top-0 z-20 w-full py-6">
       <div className="wrapper flex items-center justify-between">
         <div className="w-[calc(15%)]">
-          <Link to={"/"}>
+          <Link to={"/"} className="flex items-center gap-2.5">
             <img src={newLogo} alt="" />
           </Link>
         </div>
@@ -33,6 +31,7 @@ const Header = () => {
               "border-lightGray bg-lightGray dark:bg-black",
               "[box-shadow: 2px 4px 10px 0px rgba(29, 30, 31, 0.06), -60.4px 60.4px 60.4px 0px rgba(255, 255, 255, 0.07) inset, 60.4px -60.4px 60.4px 0px rgba(255, 255, 255, 0.04) inset;] backdrop-blur-sm",
               "w-[calc(70%-150px)] rounded-xl border px-10 py-3.5",
+              "border border-white/20 shadow-sm backdrop-blur-lg",
             )}
           >
             <ul className="flex flex-wrap items-center justify-between">

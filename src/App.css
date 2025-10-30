@@ -117,11 +117,11 @@
 
 @layer component {
   .ctaBase {
-    @apply sm:font20 font14 font-helveticaNeuBold inline-flex cursor-pointer items-center justify-center gap-2.5 rounded-xl border-none px-[38px] py-4 leading-[140%] capitalize transition-all duration-300 ease-out hover:shadow-[0px_6px_10px_4px_rgba(0,0,0,0.15)] sm:px-4 sm:py-2.5 2xl:px-30 2xl:py-14 [@media(min-width:1440px)]:rounded-md [@media(min-width:1440px)]:px-6 [@media(min-width:1440px)]:py-3;
+    @apply sm:font20 font14 font-helveticaNeuBold inline-flex cursor-pointer items-center justify-center gap-2.5 rounded-xl border-none px-[38px] py-4 leading-[140%] capitalize shadow-lg transition-all duration-300 ease-out hover:scale-[1.05] hover:shadow-[0px_6px_10px_4px_rgba(0,0,0,0.15)] active:scale-95 sm:px-4 sm:py-2.5 2xl:px-30 2xl:py-14 [@media(min-width:1440px)]:rounded-md [@media(min-width:1440px)]:px-6 [@media(min-width:1440px)]:py-3;
   }
 
   .ctaBlue {
-    @apply bg-midnight-blue text-white;
+    @apply bg-[#0A0F29] text-white hover:bg-[#151C38];
   }
 
   .ctaWhite {
